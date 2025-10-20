@@ -1,0 +1,5 @@
+05/07/2022 17:19:06|ERROR|FactorioRCon|DESKTOP-OMABGCG\Helfima|System.Net.Internals.SocketExceptionFactory+ExtendedSocketException (10061): Aucune connexion n’a pu être établie car l’ordinateur cible l’a expressément refusée. 127.0.0.1:55001
+   at System.Net.Sockets.Socket.DoConnect(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.Sockets.Socket.Connect(EndPoint remoteEP)
+   at FactorioRCon.Classes.RCon.Connect(IPAddress host, UInt16 port, String password) in E:\Perso\repos\FactorioRCon\FactorioRCon\Classes\RCon.cs:line 42
+   at FactorioRCon.MainWindow.Connect_Click(Object sender, RoutedEventArgs e) in E:\Perso\repos\FactorioRCon\FactorioRCon\MainWindow.xaml.cs:line 39

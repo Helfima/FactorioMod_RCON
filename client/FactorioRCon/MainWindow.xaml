@@ -1,0 +1,53 @@
+﻿<Window x:Class="FactorioRCon.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:FactorioRCon"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800" Loaded="Window_Loaded">
+    <Window.Resources>
+        <Style x:Key="TextBoxStyle" TargetType="{x:Type TextBox}">
+            <Setter Property="Background" Value="WhiteSmoke"/>
+            <Setter Property="Margin" Value="3,0,3,0"/>
+            <Setter Property="MinWidth" Value="100"/>
+        </Style>
+    </Window.Resources>
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="auto" />
+            <RowDefinition Height="*" />
+        </Grid.RowDefinitions>
+
+        <Grid Grid.Row="0" Margin="3">
+            <StackPanel Orientation="Horizontal">
+                <TextBlock Text="Server IP" />
+                <TextBox x:Name="ServerIp" Text="127.0.0.1" Style="{StaticResource TextBoxStyle}"/>
+
+                <TextBlock Text="Port" />
+                <TextBox x:Name="ServerPort" Text="55001" Style="{StaticResource TextBoxStyle}"/>
+
+                <TextBlock Text="Password" />
+                <TextBox x:Name="Password" Text="test" Style="{StaticResource TextBoxStyle}"/>
+
+                <Button x:Name="Connect" Content="Connect" Click="Connect_Click" />
+                <Button x:Name="DisConnect" Content="DisConnect" />
+            </StackPanel>
+        </Grid>
+
+        <Grid Grid.Row="1" Margin="3">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="auto" />
+                <RowDefinition Height="*" />
+            </Grid.RowDefinitions>
+            <StackPanel Grid.Row="0" Orientation="Horizontal">
+                <TextBox x:Name="Command" Text="/help" Style="{StaticResource TextBoxStyle}"/>
+                <Button x:Name="SendCommand" Content="Send Command" Click="SendCommand_Click" />
+            </StackPanel>
+
+            <StackPanel Grid.Row="1" Orientation="Horizontal" Margin="3" >
+                <TextBox Text="{Binding Response}" TextWrapping="Wrap" Width="700"/>
+            </StackPanel>
+        </Grid>
+    </Grid>
+</Window>
