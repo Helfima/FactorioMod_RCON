@@ -2,6 +2,22 @@
 
 Test Factorio RCON
 
+## Le principe
+
+Le mod ajoute des commandes dans Factorio pour les interrogations.
+
+Le `rcon.print( message )` retourne le resultat
+
+https://lua-api.factorio.com/latest/classes/LuaRCON.html
+
+Le test consiste à demander le contenu d'une recette.
+
+Charge au Dev de formater le retour et les commandes nécessaires.
+
+Il doit être mossible de réagir aux événements du jeu.
+
+Le client en C# sert à tester les commandes
+
 ## Configuration Factorio
 
 Editer le fichier `Factorio_Dir\config\config.ini`
